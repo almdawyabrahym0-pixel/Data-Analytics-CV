@@ -6,19 +6,29 @@ My CV as a data analyst, kept here as a single PDF.
 
 | File | What it is |
 | --- | --- |
-| [`DA.Ibrahim.pdf`](DA.Ibrahim.pdf) | My latest CV |
+| [`DA.Ibrahim.pdf`](DA.Ibrahim.pdf) | My current CV, two pages |
 
-This is the current version. The same PDF is linked from my [portfolio site](https://almdawyabrahym0-pixel.github.io/Portfolio/).
+This is the current version, and it is the same PDF the Download CV button on my [portfolio site](https://almdawyabrahym0-pixel.github.io/Portfolio/) serves.
 
 ## What the CV covers
 
-- **Summary**: data analyst with a foundation in Business Information Systems, working in Python, SQL and Power BI
-- **Education**: BSc in Business Information Systems, Tanta, Egypt (2024 to present)
-- **Skills**: Python (Pandas, NumPy), SQL Server / T-SQL, Power BI, Tableau, Excel and dashboards, data cleaning, exploratory and statistical analysis
-- **Experience**: Business Intelligence project intern, Digital Egypt Pioneers Initiative (11/2025 to 06/2026); freelance data analyst (02/2026 to present)
-- **Projects**: BMW global sales, Spotify listening data, international school performance dashboard, chocolate sales, AI tools market, World Cup 2026, Social Pulse
-- **Courses**: Business Intelligence Professional Track (Digital Egypt Pioneers Initiative), Data Analysis Professional Certification (Coursera), Business English Track Round 4 (DEPI, delivered by Berlitz), LinkedIn Content and Creative Design Certification (LinkedIn Marketing Academy), 7D Summit 2026 certificate of participation
+- **Summary**: data analyst with a foundation in Business Information Systems, 10+ freelance clients and eight projects, six of them with live dashboards
+- **Experience**: Business Intelligence intern, Digital Egypt Pioneers Initiative (11/2025 to 06/2026); freelance data analyst (02/2026 to present)
+- **Education**: Bachelor of Engineering, Business, High Institute for Computers and Management Information Systems (HICMIS), 09/2024 to present
+- **Skills**: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL Server / T-SQL, MySQL, Oracle, data warehouse and schema design, ETL, Power BI, Tableau, advanced Excel, Git, Jupyter
+- **Certifications**: Business Intelligence Professional Track (DEPI), Business English Track Round 4 (DEPI, delivered by Berlitz), LinkedIn Content and Creative Design (LinkedIn Marketing Academy), 7D Summit 2026
 - **Languages**: Arabic, English
+
+## The eight projects in the CV
+
+- **[Global BMW Sales Analysis](https://github.com/almdawyabrahym0-pixel/Data-analysis-for-the-BMW-brand)** · Python (Pandas), data visualization · [live dashboard](https://almdawyabrahym0-pixel.github.io/Data-analysis-for-the-BMW-brand/)
+- **[Spotify App Data Analysis](https://github.com/almdawyabrahym0-pixel/Spotify-application-data-analysis)** · Python, data wrangling · [live dashboard](https://almdawyabrahym0-pixel.github.io/Spotify-application-data-analysis/)
+- **[International School Performance Dashboard](https://github.com/almdawyabrahym0-pixel/School-Performance-KPI-Analysis)** · Power BI, business intelligence · [live dashboard](https://almdawyabrahym0-pixel.github.io/School-Performance-KPI-Analysis/)
+- **[Chocolate Sales Analysis](https://github.com/almdawyabrahym0-pixel/Chocolate-Sales-Analysis)** · Excel, Power BI · [live dashboard](https://almdawyabrahym0-pixel.github.io/Chocolate-Sales-Analysis/)
+- **[AI Tools Market Analysis](https://github.com/almdawyabrahym0-pixel/AI-tools-market-analysis)** · market research · [live dashboard](https://almdawyabrahym0-pixel.github.io/AI-tools-market-analysis/)
+- **[World Cup 2026 Data Analysis](https://github.com/almdawyabrahym0-pixel/world-cup-2026-data-analysis)** · statistical analysis · Power BI report, no live dashboard
+- **[Social Pulse: Teen Mental Health Analytics](https://github.com/almdawyabrahym0-pixel/Social-Pulse-Teen-Mental-Health-Analytics)** · social media analysis · [live dashboard](https://almdawyabrahym0-pixel.github.io/Social-Pulse-Teen-Mental-Health-Analytics/)
+- **[LinkedIn Job Market Analysis](https://github.com/almdawyabrahym0-pixel/LinkedIn-data-analysis)** · Python, SQL Server, Streamlit · Streamlit portal runs locally, no live dashboard
 
 ## Contact
 
