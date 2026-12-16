@@ -12,7 +12,7 @@ This is the current version, and it is the same PDF the Download CV button on my
 
 ## What the CV covers
 
-- **Summary**: data analyst with a foundation in Business Information Systems, 10+ freelance clients and eight projects, six of them with live dashboards
+- **Summary**: data analyst with a foundation in Business Information Systems, 10+ freelance clients and eight projects, all eight with live dashboards
 - **Experience**: Business Intelligence intern, Digital Egypt Pioneers Initiative (11/2025 to 06/2026); freelance data analyst (02/2026 to present)
 - **Education**: Bachelor of Engineering, Business, High Institute for Computers and Management Information Systems (HICMIS), 09/2024 to present
 - **Skills**: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL Server / T-SQL, MySQL, Oracle, data warehouse and schema design, ETL, Power BI, Tableau, advanced Excel, Git, Jupyter
@@ -26,9 +26,9 @@ This is the current version, and it is the same PDF the Download CV button on my
 - **[International School Performance Dashboard](https://github.com/almdawyabrahym0-pixel/School-Performance-KPI-Analysis)** · Power BI, business intelligence · [live dashboard](https://almdawyabrahym0-pixel.github.io/School-Performance-KPI-Analysis/)
 - **[Chocolate Sales Analysis](https://github.com/almdawyabrahym0-pixel/Chocolate-Sales-Analysis)** · Excel, Power BI · [live dashboard](https://almdawyabrahym0-pixel.github.io/Chocolate-Sales-Analysis/)
 - **[AI Tools Market Analysis](https://github.com/almdawyabrahym0-pixel/AI-tools-market-analysis)** · market research · [live dashboard](https://almdawyabrahym0-pixel.github.io/AI-tools-market-analysis/)
-- **[World Cup 2026 Data Analysis](https://github.com/almdawyabrahym0-pixel/world-cup-2026-data-analysis)** · statistical analysis · Power BI report, no live dashboard
+- **[World Cup 2026 Data Analysis](https://github.com/almdawyabrahym0-pixel/world-cup-2026-data-analysis)** · statistical analysis · Power BI report, [live dashboard](https://almdawyabrahym0-pixel.github.io/world-cup-2026-data-analysis/)
 - **[Social Pulse: Teen Mental Health Analytics](https://github.com/almdawyabrahym0-pixel/Social-Pulse-Teen-Mental-Health-Analytics)** · social media analysis · [live dashboard](https://almdawyabrahym0-pixel.github.io/Social-Pulse-Teen-Mental-Health-Analytics/)
-- **[LinkedIn Job Market Analysis](https://github.com/almdawyabrahym0-pixel/LinkedIn-data-analysis)** · Python, SQL Server, Streamlit · Streamlit portal runs locally, no live dashboard
+- **[LinkedIn Job Market Analysis](https://github.com/almdawyabrahym0-pixel/LinkedIn-data-analysis)** · Python, SQL Server, Streamlit · [live dashboard](https://almdawyabrahym0-pixel.github.io/LinkedIn-data-analysis/)
 
 ## Contact
 
