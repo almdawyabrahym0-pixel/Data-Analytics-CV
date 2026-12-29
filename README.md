@@ -12,8 +12,8 @@ This is the current version, and it is the same PDF the Download CV button on my
 
 ## What the CV covers
 
-- **Summary**: data analyst with a foundation in Business Information Systems, 10+ freelance clients and eleven projects, all eleven with live dashboards
-- **Experience**: Business Intelligence intern, Digital Egypt Pioneers Initiative (11/2025 to 06/2026); freelance data analyst (02/2026 to present)
+- **Summary**: data analyst with a foundation in Business Information Systems, 10+ freelance clients and eleven projects, ten with a live dashboard and one with a live demo
+- **Experience**: Coordinator and Chief Marketing Officer at LearnEra (current); Business Intelligence intern, Digital Egypt Pioneers Initiative (11/2025 to 06/2026); freelance data analyst (02/2026 to present)
 - **Education**: Bachelor of Engineering, Business, High Institute for Computers and Management Information Systems (HICMIS), 09/2024 to present
 - **Skills**: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL Server / T-SQL, MySQL, Oracle, data warehouse and schema design, ETL, Power BI, Tableau, advanced Excel, Git, Jupyter
 - **Certifications**: Business Intelligence Professional Track (DEPI), Business English Track Round 4 (DEPI, delivered by Berlitz), LinkedIn Content and Creative Design (LinkedIn Marketing Academy), 7D Summit 2026
